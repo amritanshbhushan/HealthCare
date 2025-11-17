@@ -1,0 +1,89 @@
+.appointments-container {
+    padding: 20px;
+    background-color: #f8f9fa;
+    width: 100%;
+  
+    h2 {
+      color: #007bff;
+      margin-bottom: 20px;
+    }
+  
+    .appointments-list {
+      list-style: none;
+      padding: 0;
+      width: 100%;
+
+      .appointment-time {
+        font-weight: bold;
+      }
+
+      .appointment-doctor {
+        color: #555;
+      }
+
+      .action-btn {
+        background-color: #007bff;
+        color: white;
+        padding: 5px 10px;
+        border: none;
+        cursor: pointer;
+        font-size: 14px;
+        border-radius: 5px;
+        margin-left: 10px;
+      }
+
+      .action-btn:hover {
+        background-color: #0056b3;
+      }
+    }
+  
+    .no-appointments {
+      text-align: center;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+      p {
+        color: #555;
+      }
+  
+      .btn {
+        background-color: #007bff;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+  
+      .btn:hover {
+        background-color: #0056b3;
+      }
+    }
+  
+    .modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  
+    .modal-content {
+      background: white;
+      padding: 20px;
+      border-radius: 5px;
+      width: 400px;
+    }
+
+    table{
+      width: 100%;
+      text-align: center;
+    }
+  }
+  

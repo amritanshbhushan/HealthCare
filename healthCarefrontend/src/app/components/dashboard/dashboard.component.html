@@ -1,0 +1,25 @@
+<div class="dashboard-container">
+  <header class="dashboard-header">
+    <app-header></app-header>
+  </header>
+
+  <div class="dashboard-body">
+    <aside class="sidenav" [class.open]="isSidenavOpen">
+      <button class="toggle-button" (click)="toggleSidenav()">
+        <i class="fas" [ngClass]="isSidenavOpen ? 'fa-chevron-left' : 'fa-chevron-right'"></i>
+      </button>
+      <ul class="navigation">
+        <li><a routerLink="/dashboard/home" routerLinkActive="active"><i class="fas fa-home"></i> Home</a></li>
+        <li><a routerLink="/dashboard/appointments" routerLinkActive="active"><i class="fas fa-calendar"></i> My Appointments</a></li>
+        <li><a routerLink="/dashboard/book-appointment" routerLinkActive="active"><i class="fas fa-plus-circle"></i> Book Appointment</a></li>
+        <li><a routerLink="/dashboard/medical-records" routerLinkActive="active"><i class="fas fa-file-medical"></i> Medical Records</a></li>
+        <li><a routerLink="/dashboard/profile-settings" routerLinkActive="active"><i class="fas fa-user-cog"></i> Profile Settings</a></li>
+        <li><a routerLink="/dashboard/help-support" routerLinkActive="active"><i class="fas fa-question-circle"></i> Help/Support</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>

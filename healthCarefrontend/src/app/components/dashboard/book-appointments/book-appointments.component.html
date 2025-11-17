@@ -1,0 +1,36 @@
+<div class="book-appointment-container">
+    <h2>Book an Appointment</h2>
+  
+    <form (ngSubmit)="bookAppointment()">
+      <!-- Doctor Selection -->
+      <label for="doctor">Select Doctor:</label>
+      <select [(ngModel)]="appointment.doctor" name="doctor" (change)="onDoctorSelect()" required>
+        <option value="" disabled selected>Select a doctor</option>
+        <option *ngFor="let doctor of doctors" [value]="doctor.name">{{ doctor.name }}</option>
+      </select>
+  
+      <!-- Date Selection (Enabled only if a doctor is selected) -->
+      <label for="date">Select Date:</label>
+      <input 
+        type="date" 
+        [(ngModel)]="appointment.date" 
+        name="date" 
+        [min]="minDate" 
+        [disabled]="!isDoctorSelected" 
+        (change)="onDateSelect()" 
+        required />
+  
+      <!-- Time Selection (Enabled only if date is selected) -->
+      <label for="time">Select Time:</label>
+      <select [(ngModel)]="appointment.time" name="time" [disabled]="!appointment.date || availableTimes.length === 0" required>
+        <option value="" disabled selected>Select a time</option>
+        <option *ngFor="let time of availableTimes" [value]="time" [disabled]="bookedTimes.includes(time)">
+          {{ time }}
+        </option>
+      </select>
+  
+      <!-- Submit Button -->
+      <button type="submit" class="btn" [disabled]="!appointment.time">Book Appointment</button>
+    </form>
+  </div>
+  

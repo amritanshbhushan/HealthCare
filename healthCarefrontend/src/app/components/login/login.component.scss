@@ -1,0 +1,108 @@
+// Variables for colors and fonts
+// #007bff: #007bff;
+// #f8f9fa: #f8f9fa;
+// 0.25rem: 0.25rem;
+// 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1): 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+
+.outside {
+  background-image: url(../../../assets/OIP.jpg); // Add your background image
+  background-size: cover; // Ensure the image covers the entire viewport
+  background-position: center; // Center the image
+  background-repeat: no-repeat; // Prevent repeating the image
+  height: 100vh; // Ensure the body takes full height
+  margin: 0; // Remove default margin
+  overflow: hidden; // Prevent scrolling if the image is larger than the viewport
+}
+
+// Card Styles
+.login-container {
+  background-color: #f8f9fa;
+  border-radius: 0.25rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  
+  // Header Styles
+  .card-header {
+    background-color: #007bff;
+    color: white;
+    border-radius: 0.25rem 0.25rem 0 0;
+    
+    .nav-tabs {
+      justify-content: center;
+
+      .nav-item {
+        margin: 0 10px;
+
+        .nav-link {
+          color: white;
+          font-weight: bold;
+          transition: background-color 0.3s;
+
+          &.active {
+            background-color: darken(#007bff, 10%);
+          }
+
+          &:hover {
+            background-color: darken(#007bff, 15%);
+          }
+        }
+      }
+    }
+  }
+
+  // Body Styles
+  .card-body {
+    h4 {
+      margin-bottom: 20px;
+      font-weight: bold;
+      color: #007bff;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+
+      input {
+        border-radius: 0.25rem;
+        border: 1px solid #ced4da;
+        transition: border-color 0.3s;
+
+        &:focus {
+          border-color: #007bff;
+          box-shadow: 0 0 0.2rem rgba(#007bff, 0.25);
+        }
+      }
+    }
+
+    // Button Styles
+    button {
+      background-color: #007bff;
+      border: none;
+      border-radius: 0.25rem;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: darken(#007bff, 10%);
+      }
+    }
+  }
+
+  // Footer Styles
+  .card-footer {
+    p {
+      margin: 0;
+      color: #6c757d;
+
+      a {
+        color: #007bff;
+        text-decoration: underline;
+
+        &:hover {
+          text-decoration: none;
+          color: darken(#007bff, 10%);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+    .header-left {
+      .logo {
+        height: 50px;
+      }
+    }
+  
+    .header-right {
+      display: flex;
+      align-items: center;
+  
+      .notifications {
+        position: relative;
+        margin-right: 20px;
+  
+        .material-icons {
+          font-size: 24px;
+          color: #555;
+          cursor: pointer;
+        }
+  
+        .badge {
+          position: absolute;
+          top: -5px;
+          right: -10px;
+          background-color: red;
+          color: #fff;
+          border-radius: 50%;
+          padding: 3px 6px;
+          font-size: 12px;
+          font-weight: bold;
+        }
+      }
+  
+      .profile-dropdown {
+        position: relative;
+  
+        .profile-icon {
+          height: 40px;
+          width: 40px;
+          border-radius: 50%;
+          cursor: pointer;
+        }
+  
+        .dropdown-menu {
+          display: none;
+          position: absolute;
+          right: 0;
+          top: 50px;
+          background-color: #fff;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+          border-radius: 4px;
+          z-index: 10;
+  
+          ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+  
+            li {
+              padding: 10px 20px;
+  
+              a {
+                text-decoration: none;
+                color: #333;
+                display: block;
+                transition: background 0.3s;
+  
+                &:hover {
+                  background-color: #f4f4f4;
+                }
+              }
+            }
+          }
+        }
+  
+        &:hover .dropdown-menu {
+          display: block;
+        }
+      }
+    }
+  }
+  

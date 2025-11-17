@@ -1,0 +1,68 @@
+<div class="outside">
+  <div class="login-container card shadow-sm mt-5">
+    <!-- Card Header with Tabs -->
+    <div class="card-header">
+      <ul class="nav nav-tabs card-header-tabs">
+        <li class="nav-item">
+          <a 
+            class="nav-link active" 
+            (click)="isAdmin = false"
+            [class.active]="!isAdmin"
+            href="javascript:void(0);">
+            Patient Login
+          </a>
+        </li>
+        <li class="nav-item">
+          <a 
+            class="nav-link" 
+            (click)="isAdmin = true"
+            [class.active]="isAdmin"
+            href="javascript:void(0);">
+            Admin Login
+          </a>
+        </li>
+      </ul>
+    </div>
+  
+    <!-- Card Body with Login Form -->
+    <div class="card-body">
+      <h4 class="text-center mb-4">{{ isAdmin ? 'Admin Login' : 'Patient Login' }}</h4>
+      <form (ngSubmit)="onSubmit()">
+        <!-- Email Input -->
+        <div class="form-group">
+          <input
+            [(ngModel)]="loginData.email"
+            name="email"
+            type="email"
+            class="form-control"
+            placeholder="Email"
+            required
+          />
+        </div>
+  
+        <!-- Password Input -->
+        <div class="form-group mt-3">
+          <input
+            [(ngModel)]="loginData.password"
+            name="password"
+            type="password"
+            class="form-control"
+            placeholder="Password"
+            required
+          />
+        </div>
+  
+        <!-- Submit Button -->
+        <button type="submit" class="btn btn-primary btn-block mt-4">Login</button>
+      </form>
+    </div>
+  
+    <!-- Card Footer -->
+    <div class="card-footer text-center">
+      <p class="mb-0">
+        Don't have an account? <a (click)="onRegister()" class="text-primary">{{ isAdmin ? 'Register for Admin' : 'Register for Patient' }}</a>
+      </p>
+    </div>
+  </div>
+  
+</div>

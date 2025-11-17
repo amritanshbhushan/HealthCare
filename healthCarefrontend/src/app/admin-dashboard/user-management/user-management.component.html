@@ -1,0 +1,15 @@
+<div class="user-management">
+    <h2>User    Management</h2>
+    <button (click)="getAllUsers()">Get All Users</button>
+  
+    <div *ngIf="users.length > 0">
+      <h3>User List</h3>
+      <ul>
+        <li *ngFor="let user of users">
+          {{ user.name }} ({{ user.email }}) - Role: {{ user.role }}
+          <button (click)="deleteUser(user.id)">Delete</button>
+          <button (click)="updateUserRole(user.id, 'Admin')">Make Admin</button>
+        </li>
+      </ul>
+    </div>
+</div>

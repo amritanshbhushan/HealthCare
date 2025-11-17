@@ -1,0 +1,76 @@
+.modal {
+  position: fixed; /* Position the modal */
+  top: 50%; /* Center vertically */
+  left: 50%; /* Center horizontally */
+  transform: translate(-50%, -50%); /* Adjust for centering */
+  background-color: white; /* Background color */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow effect */
+  z-index: 1000; /* Ensure modal is on top */
+  width: 400px; /* Set width of modal */
+}
+
+.modal-overlay {
+  position: fixed; /* Fullscreen overlay */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  z-index: 999; /* Below modal */
+}
+
+.modal-header {
+  display: flex; /* Use flexbox for alignment */
+  justify-content: space-between; /* Space between header and close button */
+  align-items: center; /* Center items vertically */
+  padding: 16px; /* Padding around header */
+  border-bottom: 1px solid #e0e0e0; /* Bottom border */
+}
+
+.modal-header h3 {
+  margin: 0; /* Remove default margin */
+  font-size: 1.5em; /* Font size for header */
+  color: #333; /* Header text color */
+}
+
+.closeBtn {
+  background-color: #007bff; /* Keep transparent background */
+  color: white; /* Close button text color */
+  border: none; /* No border */
+  font-size: 1.5em; /* Font size for close button */
+  cursor: pointer; /* Pointer cursor on hover */
+}
+
+.modal-content {
+  padding: 16px; /* Padding for content */
+}
+
+.modal-footer {
+  display: flex; /* Use flexbox for footer */
+  justify-content: flex-end; /* Align buttons to the right */
+  padding: 16px; /* Padding for footer */
+  border-top: 1px solid #e0e0e0; /* Top border */
+}
+
+.btn {
+  padding: 8px 16px; /* Button padding */
+  margin-left: 8px; /* Space between buttons */
+  border: none; /* No border */
+  border-radius: 4px; /* Rounded corners */
+  cursor: pointer; /* Pointer cursor on hover */
+}
+
+.btnCancel {
+  background-color: #007bff; /* Red background for cancel */
+  color: white; /* White text */
+}
+
+.btnOk {
+  background-color: #007bff; /* Green background for ok */
+  color: white; /* White text */
+}
+
+.btnOk:hover, .btnCancel:hover, .closeBtn:hover {
+  background-color: #0056b3; /* Darker shade on hover */
+}

@@ -1,0 +1,33 @@
+<div class="register-container">
+    <h2>Register</h2>
+    <form (ngSubmit)="onSubmit()">
+      <div style="display: flex; justify-content: space-between;">
+        <div style="flex: 1; margin-right: 10px;">
+          <input style="width: 174px;" [(ngModel)]="registerData.firstName" name="firstName" placeholder="First Name" autocomplete="off" required />
+        </div>
+        <div style="flex: 1;">
+          <input style="width: 174px;" [(ngModel)]="registerData.lastName" name="lastName" placeholder="Last Name" autocomplete="off" required />
+        </div>
+      </div>
+      <div style="display: flex; justify-content: space-between;">
+          <div style="flex: 1; margin-right: 10px;">
+            <input style="width: 174px;" [(ngModel)]="registerData.dateOfBirth" name="dateOfBirth" type="date" placeholder="Date of Birth" required />
+          </div>
+          <div style="flex: 1;">
+            <input style="width: 174px;" [(ngModel)]="registerData.mobileNumber" name="mobileNumber" type="tel" pattern="^[0-9]{10}$" maxlength="10" autocomplete="off" (input)="restrictToNumbers($event)" placeholder="Mobile Number" required />
+          </div>
+      </div>
+      <div>
+        <input [(ngModel)]="registerData.email" name="email" placeholder="Email" autocomplete="off" required />
+      </div>
+      
+      <div>
+        <input [(ngModel)]="registerData.password" name="password" type="password" placeholder="Password" autocomplete="off" required />
+      </div>
+      <div>
+        <input [(ngModel)]="registerData.confirmPassword" name="confirmPassword" type="password" placeholder="Confirm Password" autocomplete="off" required />
+      </div>
+      <button type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a routerLink="/login">Login here</a></p>
+</div>

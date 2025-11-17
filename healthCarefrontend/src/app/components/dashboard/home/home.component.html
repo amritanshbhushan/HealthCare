@@ -1,0 +1,65 @@
+<div class="home-overview">
+  <!-- Appointment Overview Section -->
+  <section class="appointments-overview">
+    <h2>Upcoming Appointments</h2>
+    <div class="appointments-list" *ngIf="appointments.length !== 0">
+      <table>
+        <tr>
+          <th>Appointment Date</th>
+          <th>Appointment Time</th>
+          <th>Doctor Name</th>
+          <th>Action</th>
+        </tr>
+        <tr *ngFor="let appointment of appointments">
+          <td>{{appointment.date}}</td>
+          <td class="appointment-time">{{appointment.time}}</td>
+          <td class="appointment-doctor">{{appointment.doctor}}</td>
+          <td>
+            <button (click)="openRescheduleModal(appointment)" class="action-btn">Reschedule</button>
+            <button (click)="cancel(appointment.id)" class="action-btn">Cancel</button>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div *ngIf="appointments.length === 0" class="no-appointments">
+      <p>You have no upcoming appointments.</p>
+      <button routerLink="/dashboard/book-appointment" class="btn">Book Appointment</button>
+    </div>
+  </section>
+
+  <!-- Quick Access Section -->
+  <section class="quick-actions">
+    <h2>Quick Actions</h2>
+    <div class="quick-action-btns">
+      <button routerLink="/dashboard/book-appointment" class="btn">Book New Appointment</button>
+      <button routerLink="/dashboard/appointments" class="btn">View My Appointments</button>
+      <button routerLink="/dashboard/medical-records" class="btn">View Medical Records</button>
+    </div>
+  </section>
+
+  <!-- Health Tips Section -->
+  <section class="health-tips">
+    <h2>Health Tips</h2>
+    <div class="tips">
+      <p>Stay hydrated and make sure to exercise regularly!</p>
+      <p>Consider scheduling your annual check-up today!</p>
+    </div>
+  </section>
+
+  <!-- Recent Medical Records Section -->
+  <section class="recent-records">
+    <h2>Recent Medical Records</h2>
+    <table class="medical-records-list">
+      <tr>
+        <th>Date</th>
+        <th>Test Name</th>
+        <th>Action</th>
+      </tr>
+      <tr *ngFor="let record of medicalRecords">
+        <td>{{ record.date }}</td>
+        <td>{{ record.type }}</td>
+        <td><button (click)="downloadRecord(record.id)" class="btn">Download</button></td>
+      </tr>
+    </table>
+  </section>
+</div>

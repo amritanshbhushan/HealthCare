@@ -1,0 +1,59 @@
+/* General styles for the register container */
+.register-container {
+    max-width: 400px; /* Set a maximum width for the form */
+    margin: 50px auto; /* Center the form vertically and horizontally */
+    padding: 20px; /* Add some padding */
+    border: 1px solid #ccc; /* Light border around the form */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    background-color: #f9f9f9; /* Light background color */
+  }
+  
+  /* Style for the heading */
+  .register-container h2 {
+    text-align: center; /* Center the heading */
+    margin-bottom: 20px; /* Space below the heading */
+  }
+  
+  /* Style for input fields */
+  .register-container input {
+    width: 378px; /* Full width */
+    padding: 10px; /* Padding inside the input */
+    margin: 10px 0; /* Space above and below the input */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 4px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+  }
+  
+  /* Style for the submit button */
+  .register-container button {
+    width: 100%; /* Full width */
+    padding: 10px; /* Padding inside the button */
+    background-color: #007bff; /* Bootstrap primary color */
+    color: white; /* Text color */
+    border : none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+  }
+  
+  /* Change button color on hover */
+  .register-container button:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+  }
+  
+  /* Style for the login link */
+  .register-container p {
+    text-align: center; /* Center the text */
+    margin-top: 15px; /* Space above the paragraph */
+  }
+  
+  .register-container a {
+    color: #007bff; /* Link color */
+    text-decoration: none; /* Remove underline */
+  }
+  
+  .register-container a:hover {
+    text-decoration: underline; /* Underline on hover */
+  }

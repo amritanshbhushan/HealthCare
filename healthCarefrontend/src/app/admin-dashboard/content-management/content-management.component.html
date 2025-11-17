@@ -1,0 +1,18 @@
+<div class="content-management">
+    <h2>Content Management</h2>
+    <form (ngSubmit)="addContent(newContent)">
+      <input [(ngModel)]="newContent.title" name="title" placeholder="Title" required>
+      <textarea [(ngModel)]="newContent.description" name="description" placeholder="Description" required></textarea>
+      <button type="submit">Add Content</button>
+    </form>
+  
+    <div *ngIf="contents.length > 0">
+      <h3>Content List</h3>
+      <ul>
+        <li *ngFor="let content of contents">
+          {{ content.title }} <button (click)="deleteContent(content.id)">Delete</button>
+          <button (click)="editContent(content)">Edit</button>
+        </li>
+      </ul>
+    </div>
+  </div>

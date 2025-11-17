@@ -1,0 +1,74 @@
+<div class="profile-setting-container">
+    <div *ngIf="!isChangingPassword"> 
+        <h2>Profile Settings</h2>
+        <div class="profile-row">
+            <div class="input-box">
+                <label>First Name</label>
+                <input type="text" [(ngModel)]="user.firstName" disabled />
+            </div>
+            <div class="input-box">
+                <label>Last Name</label>
+                <input type="text" [(ngModel)]="user.lastName" disabled />
+            </div>
+        </div>
+        <div class="profile-row">
+            <div class="input-box">
+                <label>DOB</label>
+                <input type="text" [(ngModel)]="user.dateOfBirth" disabled />
+            </div>
+            <div class="input-box">
+                <label>Role</label>
+                <input type="text" [(ngModel)]="user.role" disabled />
+            </div>
+        </div>
+        <h3>Contact Details</h3>
+        <div class="profile-row">
+            <div class="input-box">
+                <label>Email</label>
+                <input type="text" [(ngModel)]="user.email" [disabled]="!isEditing" />
+            </div>
+            <div class="input-box">
+                <label>Mobile Number</label>
+                <input type="text" [(ngModel)]="user.mobileNumber" [disabled]="!isEditing" />
+            </div>
+        </div>
+    </div>
+
+    <!-- Change Password Section -->
+    <h3>Change Password</h3>
+    <div *ngIf="isChangingPassword" class="change-password-container">
+        <div class="profile-row">
+            <div class="input-box">
+                <label>Previous Password</label>
+                <input type="password" [(ngModel)]="passwordData.previousPassword" />
+            </div>
+        </div>
+        <div class="profile-row">
+            <div class="input-box">
+                <label>New Password</label>
+                <input type="password" [(ngModel)]="passwordData.newPassword" />
+            </div>
+        </div>
+        <div class="profile-row">
+            <div class="input-box">
+                <label>Confirm Password</label>
+                <input type="password" [(ngModel)]="passwordData.confirmPassword" />
+            </div>
+        </div>
+        <div class="button-row">
+            <button (click)="savePassword()">Save Password</button>
+            <button (click)="togglePasswordChange()">Cancel</button>
+        </div>
+    </div>
+    <button *ngIf="!isChangingPassword" (click)="togglePasswordChange()">Change Password</button>
+
+    <!-- Buttons -->
+    <div *ngIf="!isChangingPassword" class="button-row">
+        <button *ngIf="!isEditing" (click)="toggleEdit()">Edit Profile</button>
+        <div *ngIf="isEditing">
+            <button (click)="saveProfile()">Save</button>
+            <button (click)="toggleEdit()">Cancel</button>
+        </div>
+        <button (click)="logout()">Logout</button>
+    </div>
+</div>

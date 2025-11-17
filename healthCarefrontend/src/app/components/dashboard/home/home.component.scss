@@ -1,0 +1,139 @@
+.home-overview {
+  display: flex; /* Use flexbox for centering */
+  flex-direction: column; /* Stack children vertically */
+  justify-content: center; /* Center content vertically */
+  align-items: center; /* Center content horizontally */
+  min-height: 100vh; /* Full height of the viewport */
+  padding: 20px; /* Optional padding for spacing */
+  box-sizing: border-box; /* Include padding in width/height calculations */
+}
+
+.appointments-overview,
+.quick-actions,
+.health-tips,
+.recent-records {
+  width: 100%; /* Allow sections to take full width */
+  margin: 10px; /* Add margin for spacing between sections */
+  background-color: #f9f9f9; /* Optional background color */
+  border-radius: 8px; /* Optional rounded corners */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Optional shadow for depth */
+  padding: 20px; /* Padding inside each section */
+}
+table{
+  width: 100%;
+  text-align: center;
+}
+
+.appointments-list {
+  padding: 0;
+  width: 100%;
+
+  .appointment-time {
+    font-weight: bold;
+  }
+
+  .appointment-doctor {
+    color: #555;
+  }
+
+  .action-btn{
+    background-color: #007bff;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+    margin-left: 10px;
+  }
+
+  .action-btn:hover {
+    background-color: #0056b3;
+  }
+}
+.btn{
+background-color: #007bff;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+    margin-left: 10px;
+  }
+
+  .btn:hover {
+    background-color: #0056b3;
+  }
+
+  .medical-records-list{
+    list-style: none;
+  }
+  .modal {
+    position: fixed; /* Fix the modal in the viewport */
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Adjust position to truly center */
+    width: 90%; /* Responsive width */
+    max-width: 500px; /* Maximum width for larger screens */
+    background-color: #fff; /* Background color of the modal */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Shadow for depth */
+    z-index: 1001; /* Ensure it appears above other content */
+    padding: 20px; /* Padding inside the modal */
+    overflow: hidden; /* Prevent overflow */
+  }
+  
+  .modal-backdrop {
+    position: fixed; /* Fix the backdrop in the viewport */
+    top: 0; /* Cover the entire viewport */
+    left: 0; /* Cover the entire viewport */
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    z-index: 1000; /* Ensure it appears below the modal */
+  }
+  
+  .modal-content {
+    display: flex; /* Flexbox for layout */
+    flex-direction: column; /* Stack elements vertically */
+  }
+  
+  .modal-header {
+    font-size: 1.5em; /* Larger font for the header */
+    margin-bottom: 15px; /* Space below the header */
+    font-weight: bold; /* Bold text */
+  }
+  
+  .modal-body {
+    flex-grow: 1; /* Allow body to take remaining space */
+    margin-bottom: 20px; /* Space below the body */
+  }
+  
+  .modal-footer {
+    display: flex; /* Flexbox for footer layout */
+    justify-content: flex-end; /* Align buttons to the right */
+  }
+  
+  .btn {
+    background-color: #007bff; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    padding: 10px 15px; /* Padding for buttons */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+    margin-left: 10px; /* Space between buttons */
+  }
+  
+  .btn:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+  }
+  
+  .close-btn {
+    background-color: transparent; /* Transparent background for close button */
+    color: #333; /* Close button text color */
+    border: none; /* No border */
+    font-size: 1.2em; /* Font size for close button */
+    cursor: pointer; /* Pointer cursor on hover */
+  }
